@@ -17,19 +17,3 @@ Due to the nature of the varied and unconventional tools used in the surgical sp
 3) the adaptability to mount on top of different tools that may use in different surgery situation. 
 
 The tracking system should enable surgeons to be able to create and incorporate 3D annotations and hand gestures, and can be projected into the surgical field for the mentor in Virtual Reality while showing visual aids to the mentee in Augmented Reality. 
-
-
-***
-Next chapter:
-
-2. Project Approach, Objectives
-
-    a. Remote Annotations/Sending Command ability
-    
-    b. Projection on the Surgical Field 
-
-    c. Easy adaptability
-
-3. Risk and Feasibility
-4. Group and Project Development
-5. Milestones, Major Deliverables, Expectation
